@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 226" role="img" aria-label="Bugiri Farms">
+<path d="M18 168C36 142 52 128 66 128c10 0 15 8 22 16v42H10c2-6 4-12 8-18Z" fill="#1d3b2c"/>
+<path d="M112 152c9-18 20-30 34-30 18 0 32 24 46 50 2 5 3 9 4 14h-84Z" fill="#1d3b2c"/>
+<path d="M4 196c30-9 62-11 96-11s66 2 96 11c-26 18-58 28-96 28S30 214 4 196Z" fill="#8a3a22"/>
+<path d="M89 70h22l1.500 22-1 10 1 30-1 40 1 40h-25l1-40-1-40 1-30-1-10Z" fill="#d6a548" stroke="#3a2413" stroke-width="0"/>
+<rect x="86.500" y="79" width="27" height="5" rx="2.500" fill="#3a2413"/><rect x="86.500" y="176" width="27" height="5" rx="2.500" fill="#3a2413"/>
+<ellipse cx="100" cy="92" rx="4.1" ry="4.9" fill="#3a2413"/><ellipse cx="100" cy="107" rx="4.1" ry="4.9" fill="#3a2413"/><ellipse cx="100" cy="122" rx="4.1" ry="4.9" fill="#3a2413"/><ellipse cx="100" cy="137" rx="4.1" ry="4.9" fill="#3a2413"/><ellipse cx="100" cy="152" rx="4.1" ry="4.9" fill="#3a2413"/><ellipse cx="100" cy="167" rx="4.1" ry="4.9" fill="#3a2413"/>
+<path d="M100 66C94 40 72 22 38 18c2 32 24 52 60 50" fill="#5d8a36"/><path d="M50 27c18 8 34 20 47 38" fill="none" stroke="#3a2413" stroke-width="2.200" stroke-linecap="round" opacity=".55"/>
+<path d="M101 66C103 34 124 10 164 2c4 40-18 64-61 66" fill="#5d8a36"/><path d="M152 14c-22 12-38 29-50 51" fill="none" stroke="#3a2413" stroke-width="2.200" stroke-linecap="round" opacity=".55"/>
+<path d="M78 197c14-4 30-4 44 0M50 203c32-6 68-6 100 0M72 212c18-3 38-3 56 0" fill="none" stroke="#d6a548" stroke-width="2.600" stroke-linecap="round" opacity=".8"/></svg>
